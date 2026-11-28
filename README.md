@@ -1,4 +1,4 @@
-arthur.kadyrzhanov@gmail.com
+arturkadyrzhanov17@gmail.com
 
 <!---
 ArturKadyrzhanov/ArturKadyrzhanov is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
